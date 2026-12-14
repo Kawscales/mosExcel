@@ -1,0 +1,8 @@
+Student, Course, Grade
+
+Fetty, Physics, 62
+Grant, German, 95
+Landon, Trades, 100 (tried)
+Carson, Academic Algebra, 90
+Jacob, Proper Use of AI, 10
+Delvin, Basketball, 87
